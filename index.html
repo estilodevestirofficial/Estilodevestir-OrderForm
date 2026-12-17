@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><title>Estilo de Vestir – Order Form &amp; Rental Agreement</title>
+<meta name="claude:search" content="Formulir pesanan dan perjanjian sewa dress bergaya minimalis elegan ala Zara, untuk Jadetabek dan Luar Jadetabek. Langkah demi langkah: data penyewa, syarat dan ketentuan, detail sewa, kalkulator total pembayaran otomatis, lalu kirim lewat WhatsApp. Putih-hitam, huruf serif.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--fg:#111;--mute:#777;--line:#d9d9d9;--soft:#f5f5f3;--err:#b00020;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e0e0e;--fg:#f2f2f2;--mute:#999;--line:#333;--soft:#181818;--err:#ff6b81;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e0e0e;--fg:#f2f2f2;--mute:#999;--line:#333;--soft:#181818;--err:#ff6b81;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:300 14px/1.55 Inter,"Helvetica Neue",Arial,sans-serif}
+.w{max-width:520px;margin:0 auto;padding:36px 24px 72px}
+.brand{text-align:center;font:400 32px "Bodoni Moda",Didot,Georgia,serif;margin:20px 0 4px}
+.sub{text-align:center;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-bottom:32px}
+.tabs{display:flex;border-bottom:1px solid var(--line);margin-bottom:28px}
+.tabs button{flex:1;background:none;border:0;border-bottom:1px solid transparent;margin-bottom:-1px;padding:12px 0;font:inherit;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);cursor:pointer}
+.tabs button.on{color:var(--fg);border-bottom-color:var(--fg)}
+.steps{display:flex;gap:6px;margin-bottom:28px}.steps i{flex:1;height:2px;background:var(--line)}.steps i.on{background:var(--fg)}
+h2{font:400 22px "Bodoni Moda",Georgia,serif;margin:0 0 6px;text-align:center}
+.lead{text-align:center;font-size:12px;color:var(--mute);margin:0 0 26px}
+.f{margin-bottom:24px}
+label,.lb{display:block;font-size:10.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+input,select,textarea{width:100%;background:transparent;color:var(--fg);border:0;border-bottom:1px solid var(--line);border-radius:0;padding:8px 0;font:inherit;font-size:16px;outline:0;appearance:none;-webkit-appearance:none}
+input:focus,select:focus,textarea:focus{border-bottom-color:var(--fg)}textarea{min-height:42px;height:42px;resize:none;overflow:hidden;line-height:1.4}
+.row{display:flex;gap:18px}.row .f{flex:1;min-width:0}
+.h{font-size:12px;color:var(--mute);margin-top:6px}
+.box{background:var(--soft);padding:16px;font-size:12.5px;margin-bottom:22px}.box b{font-weight:500}
+details{border:1px solid var(--line);margin-bottom:18px}summary{padding:14px;cursor:pointer;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+details div{padding:0 14px 14px;font-size:12.5px}details li{margin-bottom:6px}
+.ck{display:flex;gap:12px;align-items:flex-start;margin-bottom:16px;font-size:13px;cursor:pointer}
+.ck input{width:18px;height:18px;margin:2px 0 0;flex:none;appearance:auto;-webkit-appearance:checkbox;accent-color:var(--fg)}
+table{width:100%;border-collapse:collapse;font-size:13px}td{padding:9px 0;border-bottom:1px solid var(--line)}td:last-child{text-align:right}
+tr.t td{font:500 16px "Bodoni Moda",Georgia,serif;border-bottom:0;padding-top:14px}
+.err{color:var(--err);font-size:12px;min-height:1.2em;margin:0 0 12px}
+.nav{display:flex;gap:12px;margin-top:8px}
+.btn{flex:1;padding:15px;font:inherit;font-size:11px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;border:1px solid var(--fg);background:var(--fg);color:var(--bg)}
+.btn.o{background:transparent;color:var(--fg)}
+[hidden]{display:none!important}
+</style><script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script></head><body><div class="w">
+<div class="brand">Estilo de Vestir</div><div class="sub">Order Form &amp; Rental Agreement</div>
+<div class="tabs"><button id="m-jab" class="on" type="button">Jadetabek</button><button id="m-lk" type="button">Luar Jadetabek</button></div>
+<div class="steps"><i class="on"></i><i></i><i></i><i></i></div>
+
+<section data-s="0"><h2>Data Penyewa</h2><p class="lead">Dengan mengirim form ini, penyewa dianggap menyetujui seluruh Syarat &amp; Ketentuan Estilo de Vestir Rent.</p>
+<div class="f"><label for="nama">Nama lengkap (sesuai KTP)</label><input id="nama" autocomplete="name"></div>
+<div class="f"><label for="ig">Username Instagram</label><input id="ig" placeholder="@username"><div class="h">Wajib akun asli dan aktif. Pesanan dengan akun palsu tidak diproses.</div></div>
+<div class="f"><label for="wa">No. WhatsApp penyewa</label><input id="wa" type="tel" inputmode="tel"><div class="h">Wajib sama dengan nomor WhatsApp yang kamu pakai untuk chat ke admin. Invoice dan konfirmasi dikirim ke nomor ini.</div></div>
+<div class="f"><label for="alamat">Alamat lengkap</label><textarea id="alamat"></textarea></div>
+<div class="f"><label for="ktp">Foto KTP / SIM / ID pekerja</label><input id="ktp" type="file" accept="image/*"><div class="h">Nama di KTP harus sama dengan nama pemilik rekening pengirim dan rekening pengembalian deposit.</div></div>
+<label class="ck"><input type="checkbox" id="cPriv"><span>Saya setuju foto KTP/ID dan data pribadi saya dipakai hanya untuk verifikasi sewa dan disimpan secara privat oleh Estilo de Vestir.</span></label>
+<details><summary>Ketentuan tambahan (wajib dibaca)</summary><div><ol>
+<li>Penyewa wajib melampirkan foto KTP/SIM asli sebelum transaksi diproses.</li>
+<li>Nama pada KTP harus sesuai dengan nama pada rekening pengirim dan rekening pengembalian deposit.</li>
+<li>Setelah pembayaran, pesanan bersifat final: tidak ada pembatalan, refund, reschedule, pergantian size, maupun penukaran model.</li>
+<li>Ketidaksesuaian ukuran, model, atau preferensi pribadi bukan dasar pembatalan, refund, atau pertukaran.</li>
+<li>Komplain kondisi produk wajib melampirkan video unboxing produk masih tersegel, maksimal 3 jam setelah produk diterima.</li>
+<li>Pengiriman &amp; pengembalian mengikuti jam operasional (10.00–<span id="jam">18.00</span> WIB). Di luar jam operasional tetap dihitung hari sewa berjalan.</li>
+<li class="lk">Pengiriman luar kota dilakukan H-1 dari tanggal pemakaian dengan layanan NEXT DAY.</li>
+<li>Keterlambatan ekspedisi di luar tanggung jawab Estilo de Vestir dan bukan dasar pembatalan atau refund.</li>
+<li>Keterlambatan pengembalian akibat kendala ekspedisi dikenakan denda extra sewa per hari hingga barang diterima kembali.</li>
+<li>Penyewa menyetujui seluruh T&amp;C: periode sewa, deposit &amp; pengembaliannya, denda keterlambatan, kerusakan &amp; kehilangan, force majeure, sanksi &amp; blacklist.</li>
+<li>Data pribadi dijamin kerahasiaannya dan hanya untuk administrasi sewa.</li>
+<li>First Pay, First Get. Tidak ada booking tanpa pembayaran.</li></ol></div></details>
+<label class="ck"><input type="checkbox" id="c1"><span>SUDAH BACA</span></label>
+</section>
+
+<section data-s="1" hidden><h2>Detail Sewa</h2><p class="lead">Masa sewa standar 3 hari, dihitung sejak baju diterima.</p>
+<details class="jb"><summary>Rental timeline</summary><div><p><b>Regular:</b> kurir wajib <b>Instant atau Same Day</b>. Pickup paket dari EDV 10.00–17.00 WIB, paket diterima di hari yang sama → hari pemakaian → hari ke-3 batas pengembalian: paket dikirim sebelum 17.00 WIB dan wajib sudah diterima EDV sebelum 18.00 WIB. Jika memakai Same Day, wajib kirim link tracking ke admin.</p><p><b>Extra day:</b> jika paket baru dikembalikan di hari ke-4, langsung dihitung Extra Day 1 sesuai tarif item.</p></div></details>
+<details class="lk"><summary>Rental timeline</summary><div><p><b>Regular:</b> pickup paket → baju diterima (hari 1) → hari pemakaian (hari 2) → hari 3 wajib kirim pengembalian dengan kurir Next Day dan kirim resi ke chat EDV sebelum 17.00 WIB → paket wajib sudah tiba di EDV hari berikutnya.</p><p><b>Extra day:</b> jika paket/resi belum dikirim sesuai batas waktu, pengembalian masuk perhitungan extra day sesuai tarif item.</p></div></details>
+<div class="f"><label for="dMulai">Tanggal baju diterima (mulai sewa)</label><input id="dMulai" type="date"><div class="h">Masa sewa reguler 3 hari, otomatis dihitung dari tanggal ini.</div></div>
+<div class="box" id="tl" style="line-height:1.8">Pilih tanggal baju diterima.</div>
+<div class="f"><label for="xyes">Perlu periode sewa tambahan (extra day)?</label><select id="xyes"><option value="tidak">Tidak, saya menyewa 3 hari</option><option value="ya">Ya, saya butuh periode tambahan</option></select></div>
+<div class="f" id="xBox" hidden><label for="dExtra">Extra day sampai tanggal</label><input id="dExtra" type="date"><div class="h">Biaya extra day dihitung otomatis di langkah pembayaran.</div></div>
+<label class="ck"><input type="checkbox" id="multi"><span>Sewa lebih dari 1 baju</span></label>
+<div class="h" style="margin:-8px 0 14px">Tiap baju dihitung sendiri: deposit, extra packing<span class="lk">, biaya khusus luar jadetabek Rp25.000</span> dan extra day.</div>
+<div id="items"></div>
+<button type="button" class="btn o" id="addItem" style="display:none;margin:10px 0 26px;flex:none;width:100%">+ Tambah baju</button>
+<div class="f jb"><label for="metode">Metode pengiriman</label><select id="metode"><option>Instant – order di jam 10.30 WIB</option><option>Same-Day – order di jam 10.00 WIB</option></select><div class="h">Pengiriman dan pengembalian dipesan oleh penyewa. Keterlambatan proses pengiriman dan pengembalian di luar tanggung jawab EDV Rent.</div></div>
+<div class="box lk"><b>Extra day luar kota:</b> wajib Next Day service. Pengiriman H-2 dari tanggal pemakaian. Pastikan tanggal pemakaian benar, kesalahan pengisian menjadi tanggung jawab penyewa.</div>
+<div class="box lk"><b>Pengembalian via Paxel di hari Minggu:</b> Paxel tutup hari Minggu. Untuk pengembalian yang jatuh di hari Minggu, request pickup di aplikasi Paxel hari Senin pukul 08.00 WIB. Lewat dari itu dikenakan 1 extra day.</div>
+<div class="f lk"><label for="paxel">Panduan ukuran paket Paxel</label><select id="paxel"><option value="">Pilih sesuai item (panduan)</option><option>Size S: 1 Satin Top</option><option>Size S: 1 Satin Dress</option><option>Size M: 1 Knit / 1 Cardigan</option><option>Size M: 2 Cardigan</option><option>Size M: 2 Satin Top</option><option>Size M: 1 Pleat Dress</option><option>Size L: 2 Knit Top</option><option>Size L: 2 Cardigan</option><option>Size L: 2 Pleat Dress</option><option>Order di atas 2 pcs: custom size (tanya admin)</option></select><div class="h">Pengiriman Paxel dipesan sendiri oleh penyewa. Ini hanya simulasi/panduan ukuran paket berdasarkan jumlah dan jenis item.</div></div>
+<label class="ck lk"><input type="checkbox" id="c2"><span>SAYA MENGERTI (pengembalian Paxel hari Minggu)</span></label>
+<div class="box"><b>Ketentuan perhitungan:</b> extra day dihitung per item per hari sesuai tarif brand dan kategori. Tidak dikenakan extra day apabila paket dikembalikan sesuai ketentuan dan diterima EDV Rent sebelum pukul 18.00 WIB.</div>
+<label class="ck"><input type="checkbox" id="c3"><span>Saya setuju dengan ketentuan perhitungan</span></label>
+<label class="ck"><input type="checkbox" id="c4"><span>Saya menyatakan tanggal pemakaian sudah benar, dan bersedia membayar denda keterlambatan sesuai T&amp;C.</span></label>
+</section>
+
+<section data-s="2" hidden><h2>Payment Details</h2><p class="lead">Deposit, extra day dan biaya tambahan dihitung otomatis.</p>
+<div class="f"><label for="addon">Add-on: Estilodevestir Embroidered Signature Pouch</label><select id="addon"><option value="no">Tidak</option><option value="buy">Beli pouch – Rp17.000/pcs</option><option value="free">Gratis (min. sewa Rp500.000, di luar deposit)</option></select></div>
+<div class="f" id="addonBox" hidden><label for="pouchQty">Jumlah pouch</label><input id="pouchQty" type="number" min="1" value="1" inputmode="numeric"></div>
+<div class="h" style="margin:-8px 0 18px">Rumus per baju: harga sewa + deposit (sesuai brand) + extra packing Rp5.000<span class="lk"> + biaya luar kota Rp25.000</span> + extra day. Add-on ditambahkan sekali. Deposit dikembalikan setelah item diterima dan lolos QC.</div>
+<table id="sum"></table>
+<div class="box" style="margin-top:20px"><b>Transfer ke salah satu:</b><br>BCA 5271371692 a.n. Shiella M<br>Mandiri 1220011346122 a.n. Shiella M<br><br>Jika dari rekening beda nama, tulis keterangan: “Rental dress Estilo de Vestir – atas nama [nama penyewa sesuai KTP]”. Bukti transfer dikirim ke admin via WhatsApp.</div>
+<div class="f"><label for="bukti">Upload bukti transfer</label><input id="bukti" type="file" accept="image/*"></div>
+<div class="f"><label for="bank">Nama bank &amp; no. rekening pengembalian deposit</label><input id="bank"><div class="h">Deposit dikembalikan setelah item diterima dan lolos QC.</div></div>
+</section>
+
+<section data-s="3" hidden><h2>Ringkasan</h2><p class="lead">Periksa lalu kirim pesanan.</p><pre id="rev" style="white-space:pre-wrap;font:inherit;font-size:13px;background:var(--soft);padding:16px"></pre>
+<div id="cf" style="margin:18px 0 4px"></div><div class="box">Pesanan, foto KTP, dan bukti transfer tersimpan aman di sistem EDV. Setelahnya kamu akan diarahkan ke WhatsApp untuk konfirmasi dengan admin.</div></section>
+
+<div id="ok" hidden style="text-align:center;padding:40px 0"><h2>Terima kasih</h2><p class="lead">Pesananmu sudah kami terima. Lanjutkan konfirmasi ke admin lewat WhatsApp dari nomor yang kamu isi di form.</p><p class="h" id="okNote" hidden>Jika dalam 1 jam belum ada kabar dari admin, hubungi admin lewat WhatsApp.</p><a id="wal" class="btn" style="display:block;text-decoration:none" target="_blank" rel="noopener">Konfirmasi via WhatsApp</a></div>
+<input id="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+<p class="err" id="err" role="alert"></p>
+<div class="nav"><button class="btn o" id="bk" type="button" hidden>Kembali</button><button class="btn" id="nx" type="button">Lanjut</button></div>
+</div>
+<script>
+var ADMIN_WA="6287780267610"; // ganti nomor admin
+var ENDPOINT="https://script.google.com/macros/s/AKfycbw6stsrgEdC1a63gcd9WM6Afq8s3g9w_ddjcoGI1fS9K0u4aRNhK9MsK8gmCbwANCl56A/exec";
+var TS_SITEKEY="0x4AAAAAAGzwz5HeS77BTX3f";   /* Site key Cloudflare Turnstile (publik, aman ditaruh di sini) */
+var cfId=null,cfTok="";
+function initCf(){if(!TS_SITEKEY){$("cf").textContent="Verifikasi keamanan belum diaktifkan.";return}if(cfId!==null)return;if(!window.turnstile){setTimeout(initCf,400);return}cfId=turnstile.render("#cf",{sitekey:TS_SITEKEY,callback:function(t){cfTok=t},"expired-callback":function(){cfTok=""},"error-callback":function(){cfTok=""}})}
+function failSend(code){var b=$("nx");b.disabled=false;b.textContent="Kirim pesanan";cfTok="";try{if(cfId!==null)turnstile.reset(cfId)}catch(e){}var m={captcha:"Verifikasi keamanan gagal. Ulangi verifikasi lalu kirim lagi.","terlalu banyak":"Terlalu banyak pesanan dari data yang sama. Coba lagi nanti atau hubungi admin.",file:"Foto tidak bisa diproses. Gunakan foto JPG/PNG (maks. 4 MB), lalu coba lagi.",net:"Tidak ada koneksi internet. Coba lagi."};var k=String(code||"");$("err").textContent=k.indexOf("captcha")===0?m.captcha:(m[k]||(k.indexOf(":")>0&&/(besar|jenis|format|kosong)$/.test(k)?m.file:"Pesanan belum terkirim. Periksa isian lalu coba lagi."))}
+var $=function(i){return document.getElementById(i)},lk=true,st=0;
+var KAT={edvd:[["Top",40000],["Dress",50000],["Pants",40000]],edv:[["Top",50000],["Dress ≤ Rp150.000",50000],["Dress >150.000–200.000",70000],["Dress > Rp200.000",100000],["Set < Rp200.000",100000],["Set ≥ Rp200.000",150000]],luxe:[["Top < Rp200.000",100000],["Top ≥ Rp200.000",150000],["Dress < Rp200.000",100000],["Dress ≥ Rp200.000",150000]]};
+var DEP={edvd:100000,edv:100000,luxe:200000};
+function rp(n){return "Rp"+Math.round(n).toLocaleString("id-ID")}
+function katOpts(b){return KAT[b].map(function(k,i){return '<option value="'+i+'">'+k[0]+" — "+rp(k[1])+"/hari</option>"}).join("")}
+function itemHTML(){return '<div class="item" style="border-top:1px solid var(--line);padding-top:18px;margin-top:6px"><div class="lb" style="color:var(--fg)"><span class="ttl">Baju 1</span><a href="#" class="rm" style="float:right;color:var(--err);text-decoration:none;text-transform:none;letter-spacing:.05em;display:none">Hapus</a></div>'+
+'<div class="f"><label>Kode atau nama baju</label><input class="i-kode"></div>'+
+'<div class="row"><div class="f"><label>Size</label><input class="i-size" placeholder="Sesuai deskripsi"></div><div class="f"><label>Brand</label><select class="i-brand"><option value="edvd">EDVeryday</option><option value="edv" selected>Estilo de Vestir</option><option value="luxe">EDV Luxe</option></select></div></div>'+
+'<div class="row"><div class="f kf"><label>Kategori (untuk extra day)</label><select class="i-kat">'+katOpts("edv")+'</select></div><div class="f"><label>Harga sewa 3 hari (Rp)</label><input class="i-harga" type="number" inputmode="numeric" placeholder="150000"></div></div>'+
+'<div class="h" style="margin:-14px 0 8px">Isi sesuai harga di deskripsi Instagram.</div></div>'}
+function renum(){var a=document.querySelectorAll(".item");a.forEach(function(el,i){el.querySelector(".ttl").textContent="Baju "+(i+1);el.querySelector(".rm").style.display=i?"inline":"none"})}
+function addItem(){var d=document.createElement("div");d.innerHTML=itemHTML();$("items").appendChild(d.firstChild);renum();calc()}
+function getItems(){return Array.prototype.slice.call(document.querySelectorAll(".item")).map(function(el){var q=function(c){return el.querySelector(c)},b=q(".i-brand").value,k=KAT[b][+q(".i-kat").value]||KAT[b][0];return {kode:q(".i-kode").value.trim(),size:q(".i-size").value.trim(),b:b,bn:q(".i-brand").selectedOptions[0].text,k:k,h:+q(".i-harga").value||0}})}
+function pd(v){var a=v.split("-");return new Date(+a[0],a[1]-1,+a[2])}
+function pl(d,n){var x=new Date(d);x.setDate(x.getDate()+n);return x}
+function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function fd(d){return d.toLocaleDateString("id-ID",{weekday:"short",day:"numeric",month:"long",year:"numeric"})}
+function TL(){var v=$("dMulai").value;if(!v){$("tl").textContent="Pilih tanggal baju diterima.";return null}
+var s=pd(v),e=pl(s,2),pk=lk?pl(s,-1):s,pm=pl(s,1),xd=0,xe=null;
+if($("xyes").value==="ya"){$("dExtra").min=iso(pl(e,1));if($("dExtra").value){xe=pd($("dExtra").value);xd=Math.max(0,Math.round((xe-e)/864e5))}}
+var last=xe&&xd?xe:e,arr=pl(last,lk?1:0);
+$("tl").innerHTML="<b>Masa sewa:</b> "+fd(s)+" – "+fd(e)+" (3 hari)<br><b>Pickup paket:</b> "+fd(pk)+"<br><b>Hari pemakaian:</b> "+fd(pm)+(xd?"<br><b>Extra day:</b> "+fd(pl(e,1))+" – "+fd(xe)+" ("+xd+" hari)":"")+"<br><b>Kirim pengembalian:</b> "+fd(last)+", sebelum 17.00 WIB"+(lk?" (Next Day)":"")+"<br><b>Wajib tiba di EDV:</b> "+fd(arr)+", sebelum 18.00 WIB";
+return {s:s,e:e,pk:pk,pm:pm,xd:xd,arr:arr}}
+function getXd(){var t=TL();return t?t.xd:0}
+function calc(){var xy=$("xyes").value==="ya";document.querySelectorAll(".kf").forEach(function(e){e.style.display=xy?"":"none"});var its=getItems(),x=getXd(),r=[],tot=0,sumH=0,m=its.length>1;
+its.forEach(function(it,n){var p=m?"Baju "+(n+1)+": ":"",dep=DEP[it.b],pk=5000,fee=lk?25000:0,xdf=it.k[1]*x;
+r.push([p+"Harga sewa (3 hari)",rp(it.h)],[p+"Deposit "+it.bn,rp(dep)],[p+"Extra packing (wajib)",rp(pk)]);
+if(lk)r.push([p+"Biaya khusus sewa luar kota",rp(fee)]);
+r.push([p+"Extra day ("+rp(it.k[1])+" × "+x+" hari)",x?rp(xdf):"-"]);
+tot+=it.h+dep+pk+fee+xdf;sumH+=it.h});
+var q2=Math.max(1,+$("pouchQty").value||1),ad=$("addon").value==="buy"?17000*q2:0;tot+=ad;
+if($("addon").value==="buy")r.push(["Signature pouch ("+q2+" × Rp17.000)",rp(ad)]);if($("addon").value==="free")r.push(["Signature pouch (gratis)","Rp0"]);
+$("sum").innerHTML=r.map(function(a){return "<tr><td>"+a[0]+"</td><td>"+a[1]+"</td></tr>"}).join("")+'<tr class="t"><td>Total payment</td><td>'+rp(tot)+"</td></tr>";
+return {tot:tot,r:r,sumH:sumH,its:its}}
+["addon","pouchQty","dMulai","xyes","dExtra"].forEach(function(i){$(i).oninput=$(i).onchange=function(){$("addonBox").hidden=$("addon").value!=="buy";$("xBox").hidden=$("xyes").value!=="ya";calc()}});
+$("items").addEventListener("input",function(){calc()});
+$("items").addEventListener("change",function(e){if(e.target.classList.contains("i-brand")){var el=e.target.closest(".item");el.querySelector(".i-kat").innerHTML=katOpts(e.target.value)}calc()});
+$("items").addEventListener("click",function(e){if(e.target.classList.contains("rm")){e.preventDefault();e.target.closest(".item").remove();renum();calc()}});
+$("alamat").oninput=function(){this.style.height="auto";this.style.height=Math.max(42,this.scrollHeight)+"px"};
+$("addItem").onclick=function(){if(document.querySelectorAll(".item").length<6)addItem();else $("err").textContent="Maksimal 6 baju per pesanan."};
+$("multi").onchange=function(){$("addItem").style.display=$("multi").checked?"block":"none";if(!$("multi").checked){document.querySelectorAll(".item").forEach(function(el,i){if(i)el.remove()});renum();calc()}};
+function mode(m){lk=m;$("m-lk").className=m?"on":"";$("m-jab").className=m?"":"on";document.querySelectorAll(".lk").forEach(function(e){e.hidden=!m});document.querySelectorAll(".jb").forEach(function(e){e.hidden=m});$("jam").textContent=m?"18.00":"17.00";calc()}
+$("m-lk").onclick=function(){mode(true)};$("m-jab").onclick=function(){mode(false)};
+function show(n){st=n;if(n===2)calc();document.querySelectorAll("section").forEach(function(s){s.hidden=+s.dataset.s!==n});document.querySelectorAll(".steps i").forEach(function(e,i){e.className=i<=n?"on":""});$("bk").hidden=n===0;$("nx").textContent=n===3?"Kirim pesanan":"Lanjut";$("err").textContent="";window.scrollTo(0,0)}
+function need(ids,chk){for(var i=0;i<ids.length;i++){var e=$(ids[i]);if(!e.value.trim()){$("err").textContent="Mohon lengkapi kolom yang wajib diisi.";e.focus();return false}}
+for(var j=0;j<chk.length;j++){if(!$(chk[j]).checked){$("err").textContent="Mohon centang persetujuan yang diperlukan.";return false}}return true}
+function summary(){var c=calc(),T=TL(),L=["*ORDER "+(lk?"LUAR JADETABEK":"JADETABEK")+"*","Nama: "+$("nama").value,"IG: "+$("ig").value,"WA: "+$("wa").value,"Alamat: "+$("alamat").value,""];
+c.its.forEach(function(it,n){L.push("Baju "+(n+1)+": "+it.kode+" | Size "+it.size+" | "+it.bn+" | "+it.k[0]+" | "+rp(it.h))});
+L.push("","Masa sewa: "+fd(T.s)+" – "+fd(T.e),"Pickup: "+fd(T.pk),"Pemakaian: "+fd(T.pm),"Pengembalian tiba di EDV: "+fd(T.arr)+(T.xd?" (extra day "+T.xd+" hari)":""),(lk?"Paxel: "+($("paxel").value||"-"):"Metode: "+$("metode").value),"");
+c.r.forEach(function(a){L.push(a[0]+": "+a[1])});L.push("TOTAL: "+rp(c.tot),"","Rekening refund deposit: "+$("bank").value,"","Persetujuan T&C: ya");return L.join("\n")}
+$("bk").onclick=function(){show(st-1)};
+$("nx").onclick=function(){
+if(st===0){if(!need(["nama","ig","wa","alamat","ktp"],["cPriv","c1"]))return}
+if(st===1){if(!need(["dMulai"],[]))return;var bad=getItems().some(function(it){return !it.kode||!it.size||!it.h});if(bad){$("err").textContent="Lengkapi kode, size, dan harga sewa untuk setiap baju.";return}if(!need([],lk?["c2","c3","c4"]:["c3","c4"]))return;if($("xyes").value==="ya"&&getXd()<1){$("err").textContent="Pilih tanggal akhir extra day (setelah masa sewa 3 hari).";return}}
+if(st===2){if(!need(["bank","bukti"],[]))return;if($("addon").value==="free"&&calc().sumH<500000){$("err").textContent="Pouch gratis berlaku untuk minimal sewa Rp500.000 (di luar deposit).";return}$("rev").textContent=summary()}
+if(st<3){show(st+1);if(st===3)initCf();return}
+var b=$("nx");if(!ENDPOINT){$("err").textContent="Sistem pesanan belum terhubung (ENDPOINT kosong).";return}
+if(!TS_SITEKEY){$("err").textContent="Verifikasi keamanan belum diaktifkan. Hubungi admin.";return}if(!cfTok){$("err").textContent="Selesaikan verifikasi keamanan terlebih dahulu.";return}b.disabled=true;b.textContent="Mengirim…";$("err").textContent="";
+Promise.all([rf($("ktp").files[0]),rf($("bukti").files[0])]).then(function(f){
+var c=calc(),T=TL();
+var body={tipe:lk?"Luar Jadetabek":"Jadetabek",nama:$("nama").value,ig:$("ig").value,wa:$("wa").value,alamat:$("alamat").value,baju:c.its.map(function(i){return i.kode}).join("\n"),size:c.its.map(function(i){return i.size}).join("\n"),qty:c.its.length,brand:c.its.map(function(i){return i.bn}).join("\n"),kategori:c.its.map(function(i){return (T.xd?i.k[0]+" ":"")+"("+rp(i.h)+")"}).join("\n"),mulai:fd(T.s),selesai:fd(T.e),pickup:fd(T.pk),pemakaian:fd(T.pm),tiba:fd(T.arr),extra:T.xd,metode:lk?("Paxel: "+($("paxel").value||"-")):$("metode").value,rincian:c.r.map(function(a){return a[0]+": "+a[1]}).join("\n"),total:c.tot,bank:$("bank").value,cf:cfTok,hp:$("hp").value,ktp:f[0],bukti:f[1]};
+return fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(body)}).then(function(r){return r.json()}).then(function(j){return {j:j}},function(){return {unknown:true}})}).then(function(res){
+if(res.j&&!res.j.ok){failSend(res.j.error);return}
+if(res.unknown&&navigator.onLine===false){failSend("net");return}
+document.querySelectorAll("section,.nav,.steps,.tabs,#err,.sub").forEach(function(e){e.hidden=true});$("ok").hidden=false;$("okNote").hidden=!res.unknown;
+$("wal").href="https://wa.me/"+ADMIN_WA+"?text="+encodeURIComponent(summary().replace(/Rekening refund deposit:[^\n]*\n?/,""));window.scrollTo(0,0)}).catch(function(){failSend("file")})};
+function rf(f){return new Promise(function(res,rej){if(!f)return res(null);if(f.type.indexOf("image")===0){var im=new Image();im.onload=function(){var k=Math.min(1,1600/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=im.width*k;c.height=im.height*k;c.getContext("2d").drawImage(im,0,0,c.width,c.height);res({name:f.name.replace(/\.\w+$/,"")+".jpg",type:"image/jpeg",data:c.toDataURL("image/jpeg",.85).split(",")[1]})};im.onerror=rej;im.src=URL.createObjectURL(f)}else{rej(new Error("tipe"))}})}
+addItem();mode(false);
+</script></body></html>
