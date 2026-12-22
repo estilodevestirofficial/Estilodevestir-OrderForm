@@ -65,8 +65,9 @@ tr.t td{font:500 16px "Bodoni Moda",Georgia,serif;border-bottom:0;padding-top:14
 </section>
 
 <section data-s="1" hidden><h2>Detail Sewa</h2><p class="lead">Masa sewa standar 3 hari, dihitung sejak baju diterima.</p>
-<details class="jb"><summary>Rental timeline</summary><div><p><b>Regular:</b> kurir wajib <b>Instant atau Same Day</b>. Pickup paket dari EDV 10.00–17.00 WIB, paket diterima di hari yang sama → hari pemakaian → hari ke-3 batas pengembalian: paket dikirim sebelum 17.00 WIB dan wajib sudah diterima EDV sebelum 18.00 WIB. Jika memakai Same Day, wajib kirim link tracking ke admin.</p><p><b>Extra day:</b> jika paket baru dikembalikan di hari ke-4, langsung dihitung Extra Day 1 sesuai tarif item.</p></div></details>
-<details class="lk"><summary>Rental timeline</summary><div><p><b>Regular:</b> pickup paket → baju diterima (hari 1) → hari pemakaian (hari 2) → hari 3 wajib kirim pengembalian dengan kurir Next Day dan kirim resi ke chat EDV sebelum 17.00 WIB → paket wajib sudah tiba di EDV hari berikutnya.</p><p><b>Extra day:</b> jika paket/resi belum dikirim sesuai batas waktu, pengembalian masuk perhitungan extra day sesuai tarif item.</p></div></details>
+<div class="box" style="border-left:3px solid var(--fg);border-radius:0"><b>Penting:</b> kurir pengiriman dan pengembalian <b>dipesan oleh penyewa</b>, termasuk untuk luar kota. EDV Rent tidak memesankan kurir. Konfirmasi jam pickup ke admin sebelum memesan kurir, lalu kirim link tracking.</div>
+<details class="jb"><summary>Rental timeline</summary><div><p><b>Catatan:</b> Paxel tutup hari Minggu, jadi pengembalian hari Minggu tidak bisa menggunakan Paxel. Gunakan Grab atau GoSend Same Day.</p><p><b>Regular:</b> kurir wajib <b>Instant atau Same Day</b>. Pickup paket dari EDV 10.00–17.00 WIB, paket diterima di hari yang sama → hari pemakaian → hari ke-3 batas pengembalian: paket dikirim sebelum 17.00 WIB dan wajib sudah diterima EDV sebelum 18.00 WIB. Jika memakai Same Day, wajib kirim link tracking ke admin.</p><p><b>Extra day:</b> jika paket baru dikembalikan di hari ke-4, langsung dihitung Extra Day 1 sesuai tarif item.</p></div></details>
+<details class="lk"><summary>Rental timeline</summary><div><p><b>Regular:</b> penyewa memesan kurir Paxel untuk pickup paket dari EDV → baju diterima (hari 1) → hari pemakaian (hari 2) → hari 3 wajib kirim pengembalian dengan kurir Next Day dan kirim resi ke chat EDV sebelum 17.00 WIB → paket wajib sudah tiba di EDV hari berikutnya.</p><p><b>Extra day:</b> jika paket/resi belum dikirim sesuai batas waktu, pengembalian masuk perhitungan extra day sesuai tarif item.</p></div></details>
 <div class="f"><label for="dMulai">Tanggal baju diterima (mulai sewa)</label><input id="dMulai" type="date"><div class="h">Masa sewa reguler 3 hari, otomatis dihitung dari tanggal ini.</div></div>
 <div class="box" id="tl" style="line-height:1.8">Pilih tanggal baju diterima.</div>
 <div class="f"><label for="xyes">Perlu periode sewa tambahan (extra day)?</label><select id="xyes"><option value="tidak">Tidak, saya menyewa 3 hari</option><option value="ya">Ya, saya butuh periode tambahan</option></select></div>
@@ -78,6 +79,7 @@ tr.t td{font:500 16px "Bodoni Moda",Georgia,serif;border-bottom:0;padding-top:14
 <div class="f jb"><label for="metode">Metode pengiriman</label><select id="metode"><option>Instant – order di jam 10.30 WIB</option><option>Same-Day – order di jam 10.00 WIB</option></select><div class="h">Pengiriman dan pengembalian dipesan oleh penyewa. Keterlambatan proses pengiriman dan pengembalian di luar tanggung jawab EDV Rent.</div></div>
 <div class="box lk"><b>Extra day luar kota:</b> wajib Next Day service. Pengiriman H-2 dari tanggal pemakaian. Pastikan tanggal pemakaian benar, kesalahan pengisian menjadi tanggung jawab penyewa.</div>
 <div class="box lk"><b>Pengembalian via Paxel di hari Minggu:</b> Paxel tutup hari Minggu. Untuk pengembalian yang jatuh di hari Minggu, request pickup di aplikasi Paxel hari Senin pukul 08.00 WIB. Lewat dari itu dikenakan 1 extra day.</div>
+<div class="f lk"><label for="svc">Layanan Paxel</label><select id="svc"><option value="nd">Next Day (kota lain)</option><option value="sd">Same Day (khusus Bogor dan Bandung)</option></select><div class="h">Same Day: paket dikirim dan diterima di hari yang sama, seperti alur Jadetabek. Biaya luar kota tetap berlaku.</div></div>
 <div class="f lk"><label for="paxel">Panduan ukuran paket Paxel</label><select id="paxel"><option value="">Pilih sesuai item (panduan)</option><option>Size S: 1 Satin Top</option><option>Size S: 1 Satin Dress</option><option>Size M: 1 Knit / 1 Cardigan</option><option>Size M: 2 Cardigan</option><option>Size M: 2 Satin Top</option><option>Size M: 1 Pleat Dress</option><option>Size L: 2 Knit Top</option><option>Size L: 2 Cardigan</option><option>Size L: 2 Pleat Dress</option><option>Order di atas 2 pcs: custom size (tanya admin)</option></select><div class="h">Pengiriman Paxel dipesan sendiri oleh penyewa. Ini hanya simulasi/panduan ukuran paket berdasarkan jumlah dan jenis item.</div></div>
 <label class="ck lk"><input type="checkbox" id="c2"><span>SAYA MENGERTI (pengembalian Paxel hari Minggu)</span></label>
 <div class="box"><b>Ketentuan perhitungan:</b> extra day dihitung per item per hari sesuai tarif brand dan kategori. Tidak dikenakan extra day apabila paket dikembalikan sesuai ketentuan dan diterima EDV Rent sebelum pukul 18.00 WIB.</div>
@@ -88,7 +90,9 @@ tr.t td{font:500 16px "Bodoni Moda",Georgia,serif;border-bottom:0;padding-top:14
 <section data-s="2" hidden><h2>Payment Details</h2><p class="lead">Deposit, extra day dan biaya tambahan dihitung otomatis.</p>
 <div class="f"><label for="addon">Add-on: Estilodevestir Embroidered Signature Pouch</label><select id="addon"><option value="no">Tidak</option><option value="buy">Beli pouch – Rp17.000/pcs</option><option value="free">Gratis (min. sewa Rp500.000, di luar deposit)</option></select></div>
 <div class="f" id="addonBox" hidden><label for="pouchQty">Jumlah pouch</label><input id="pouchQty" type="number" min="1" value="1" inputmode="numeric"></div>
-<div class="h" style="margin:-8px 0 18px">Rumus per baju: harga sewa + deposit (sesuai brand) + extra packing Rp5.000<span class="lk"> + biaya luar kota Rp25.000</span> + extra day. Add-on ditambahkan sekali. Deposit dikembalikan setelah item diterima dan lolos QC.</div>
+<div class="h" style="margin:-8px 0 14px">Rumus per baju: harga sewa + deposit (sesuai brand) + extra packing Rp5.000<span class="lk"> + biaya luar kota Rp25.000</span> + extra day. Add-on ditambahkan sekali.</div>
+<div class="box"><b>Deposit refundable:</b> dikembalikan setelah item diterima dan lolos QC.</div>
+<div class="box lk"><b>Paxel tutup hari Minggu:</b> pickup Minggu dimajukan ke Sabtu, pengembalian Minggu dikirim hari Senin. Extra fee per pesanan: Rp15.000 (Estilo de Vestir dan EDVeryday) atau Rp40.000 (jika ada EDV Luxe).</div>
 <table id="sum"></table>
 <div class="box" style="margin-top:20px"><b>Transfer ke salah satu:</b><br>BCA 5271371692 a.n. Shiella M<br>Mandiri 1220011346122 a.n. Shiella M<br><br>Jika dari rekening beda nama, tulis keterangan: “Rental dress Estilo de Vestir – atas nama [nama penyewa sesuai KTP]”. Bukti transfer dikirim ke admin via WhatsApp.</div>
 <div class="f"><label for="bukti">Upload bukti transfer</label><input id="bukti" type="file" accept="image/*"></div>
@@ -128,23 +132,25 @@ function pl(d,n){var x=new Date(d);x.setDate(x.getDate()+n);return x}
 function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
 function fd(d){return d.toLocaleDateString("id-ID",{weekday:"short",day:"numeric",month:"long",year:"numeric"})}
 function TL(){var v=$("dMulai").value;if(!v){$("tl").textContent="Pilih tanggal baju diterima.";return null}
-var s=pd(v),e=pl(s,2),pk=lk?pl(s,-1):s,pm=pl(s,1),xd=0,xe=null;
+var s=pd(v),e=pl(s,2),nx=lk&&$("svc").value!=="sd",pk0=nx?pl(s,-1):s,pk=(lk&&pk0.getDay()===0)?pl(pk0,-1):pk0,sp=pk!==pk0,pm=pl(s,1),xd=0,xe=null;
 if($("xyes").value==="ya"){$("dExtra").min=iso(pl(e,1));if($("dExtra").value){xe=pd($("dExtra").value);xd=Math.max(0,Math.round((xe-e)/864e5))}}
-var last=xe&&xd?xe:e,arr=pl(last,lk?1:0);
-$("tl").innerHTML="<b>Masa sewa:</b> "+fd(s)+" – "+fd(e)+" (3 hari)<br><b>Pickup paket:</b> "+fd(pk)+"<br><b>Hari pemakaian:</b> "+fd(pm)+(xd?"<br><b>Extra day:</b> "+fd(pl(e,1))+" – "+fd(xe)+" ("+xd+" hari)":"")+"<br><b>Kirim pengembalian:</b> "+fd(last)+", sebelum 17.00 WIB"+(lk?" (Next Day)":"")+"<br><b>Wajib tiba di EDV:</b> "+fd(arr)+", sebelum 18.00 WIB";
-return {s:s,e:e,pk:pk,pm:pm,xd:xd,arr:arr}}
+var last0=xe&&xd?xe:e,last=(lk&&last0.getDay()===0)?pl(last0,1):last0,sr=last!==last0,arr=pl(last,nx?1:0);
+$("tl").innerHTML="<b>Masa sewa:</b> "+fd(s)+" – "+fd(e)+" (3 hari)<br><b>Pickup paket:</b> "+fd(pk)+(sp?" <i>(Paxel tutup Minggu, pickup dimajukan ke Sabtu)</i>":"")+"<br><b>Hari pemakaian:</b> "+fd(pm)+(xd?"<br><b>Extra day:</b> "+fd(pl(e,1))+" – "+fd(xe)+" ("+xd+" hari)":"")+"<br><b>Kirim pengembalian:</b> "+fd(last)+(sr?" <i>(Paxel tutup Minggu, dikirim hari Senin)</i>":"")+", sebelum 17.00 WIB"+(nx?" (Next Day)":lk?" (Same Day)":"")+"<br><b>Wajib tiba di EDV:</b> "+fd(arr)+", sebelum 18.00 WIB";
+return {s:s,e:e,pk:pk,pm:pm,xd:xd,arr:arr,sp:sp,sr:sr}}
 function getXd(){var t=TL();return t?t.xd:0}
-function calc(){var xy=$("xyes").value==="ya";document.querySelectorAll(".kf").forEach(function(e){e.style.display=xy?"":"none"});var its=getItems(),x=getXd(),r=[],tot=0,sumH=0,m=its.length>1;
+var SUN={edvd:15000,edv:15000,luxe:40000};
+function calc(){var xy=$("xyes").value==="ya";document.querySelectorAll(".kf").forEach(function(e){e.style.display=xy?"":"none"});var its=getItems(),tt=TL(),x=tt?tt.xd:0,r=[],tot=0,sumH=0,m=its.length>1;
 its.forEach(function(it,n){var p=m?"Baju "+(n+1)+": ":"",dep=DEP[it.b],pk=5000,fee=lk?25000:0,xdf=it.k[1]*x;
 r.push([p+"Harga sewa (3 hari)",rp(it.h)],[p+"Deposit "+it.bn,rp(dep)],[p+"Extra packing (wajib)",rp(pk)]);
 if(lk)r.push([p+"Biaya khusus sewa luar kota",rp(fee)]);
 r.push([p+"Extra day ("+rp(it.k[1])+" × "+x+" hari)",x?rp(xdf):"-"]);
 tot+=it.h+dep+pk+fee+xdf;sumH+=it.h});
+var sf=0,sn=0;if(lk&&tt){sn=(tt.sp?1:0)+(tt.sr?1:0);if(sn){var mx=Math.max.apply(null,its.map(function(i){return SUN[i.b]}));sf=mx*sn;tot+=sf;r.push(["Extra fee Minggu, Paxel tutup ("+rp(mx)+" × "+sn+")",rp(sf)])}}
 var q2=Math.max(1,+$("pouchQty").value||1),ad=$("addon").value==="buy"?17000*q2:0;tot+=ad;
 if($("addon").value==="buy")r.push(["Signature pouch ("+q2+" × Rp17.000)",rp(ad)]);if($("addon").value==="free")r.push(["Signature pouch (gratis)","Rp0"]);
 $("sum").innerHTML=r.map(function(a){return "<tr><td>"+a[0]+"</td><td>"+a[1]+"</td></tr>"}).join("")+'<tr class="t"><td>Total payment</td><td>'+rp(tot)+"</td></tr>";
 return {tot:tot,r:r,sumH:sumH,its:its}}
-["addon","pouchQty","dMulai","xyes","dExtra"].forEach(function(i){$(i).oninput=$(i).onchange=function(){$("addonBox").hidden=$("addon").value!=="buy";$("xBox").hidden=$("xyes").value!=="ya";calc()}});
+["addon","pouchQty","dMulai","xyes","dExtra","svc"].forEach(function(i){$(i).oninput=$(i).onchange=function(){$("addonBox").hidden=$("addon").value!=="buy";$("xBox").hidden=$("xyes").value!=="ya";calc()}});
 $("items").addEventListener("input",function(){calc()});
 $("items").addEventListener("change",function(e){if(e.target.classList.contains("i-brand")){var el=e.target.closest(".item");el.querySelector(".i-kat").innerHTML=katOpts(e.target.value)}calc()});
 $("items").addEventListener("click",function(e){if(e.target.classList.contains("rm")){e.preventDefault();e.target.closest(".item").remove();renum();calc()}});
@@ -170,7 +176,7 @@ var b=$("nx");if(!ENDPOINT){$("err").textContent="Sistem pesanan belum terhubung
 if(!TS_SITEKEY){$("err").textContent="Verifikasi keamanan belum diaktifkan. Hubungi admin.";return}if(!cfTok){$("err").textContent="Selesaikan verifikasi keamanan terlebih dahulu.";return}b.disabled=true;b.textContent="Mengirim…";$("err").textContent="";
 Promise.all([rf($("ktp").files[0]),rf($("bukti").files[0])]).then(function(f){
 var c=calc(),T=TL();
-var body={tipe:lk?"Luar Jadetabek":"Jadetabek",nama:$("nama").value,ig:$("ig").value,wa:$("wa").value,alamat:$("alamat").value,baju:c.its.map(function(i){return i.kode}).join("\n"),size:c.its.map(function(i){return i.size}).join("\n"),qty:c.its.length,brand:c.its.map(function(i){return i.bn}).join("\n"),kategori:c.its.map(function(i){return (T.xd?i.k[0]+" ":"")+"("+rp(i.h)+")"}).join("\n"),mulai:fd(T.s),selesai:fd(T.e),pickup:fd(T.pk),pemakaian:fd(T.pm),tiba:fd(T.arr),extra:T.xd,metode:lk?("Paxel: "+($("paxel").value||"-")):$("metode").value,rincian:c.r.map(function(a){return a[0]+": "+a[1]}).join("\n"),total:c.tot,bank:$("bank").value,cf:cfTok,hp:$("hp").value,ktp:f[0],bukti:f[1]};
+var body={tipe:lk?"Luar Jadetabek":"Jadetabek",nama:$("nama").value,ig:$("ig").value,wa:$("wa").value,alamat:$("alamat").value,baju:c.its.map(function(i){return i.kode}).join("\n"),size:c.its.map(function(i){return i.size}).join("\n"),qty:c.its.length,brand:c.its.map(function(i){return i.bn}).join("\n"),kategori:c.its.map(function(i){return (T.xd?i.k[0]+" ":"")+"("+rp(i.h)+")"}).join("\n"),mulai:fd(T.s),selesai:fd(T.e),pickup:fd(T.pk),pemakaian:fd(T.pm),tiba:fd(T.arr),extra:T.xd,metode:lk?("Paxel "+($("svc").value==="sd"?"Same Day":"Next Day")+": "+($("paxel").value||"-")):$("metode").value,rincian:c.r.map(function(a){return a[0]+": "+a[1]}).join("\n"),total:c.tot,bank:$("bank").value,cf:cfTok,hp:$("hp").value,ktp:f[0],bukti:f[1]};
 return fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(body)}).then(function(r){return r.json()}).then(function(j){return {j:j}},function(){return {unknown:true}})}).then(function(res){
 if(res.j&&!res.j.ok){failSend(res.j.error);return}
 if(res.unknown&&navigator.onLine===false){failSend("net");return}
