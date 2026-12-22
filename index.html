@@ -46,6 +46,7 @@ tr.t td{font:500 16px "Bodoni Moda",Georgia,serif;border-bottom:0;padding-top:14
 <div class="f"><label for="ig">Username Instagram</label><input id="ig" placeholder="@username"><div class="h">Wajib akun asli dan aktif. Pesanan dengan akun palsu tidak diproses.</div></div>
 <div class="f"><label for="wa">No. WhatsApp penyewa</label><input id="wa" type="tel" inputmode="tel"><div class="h">Wajib sama dengan nomor WhatsApp yang kamu pakai untuk chat ke admin. Invoice dan konfirmasi dikirim ke nomor ini.</div></div>
 <div class="f"><label for="alamat">Alamat lengkap</label><textarea id="alamat"></textarea></div>
+<label class="ck"><input type="checkbox" id="cKurir"><span style="font-weight:700;color:var(--fg)">Pickup dan pengembalian dipesan oleh penyewa</span></label>
 <div class="f"><label for="ktp">Foto KTP / SIM / ID pekerja</label><input id="ktp" type="file" accept="image/*"><div class="h">Nama di KTP harus sama dengan nama pemilik rekening pengirim dan rekening pengembalian deposit.</div></div>
 <label class="ck"><input type="checkbox" id="cPriv"><span>Saya setuju foto KTP/ID dan data pribadi saya dipakai hanya untuk verifikasi sewa dan disimpan secara privat oleh Estilo de Vestir.</span></label>
 <details><summary>Ketentuan tambahan (wajib dibaca)</summary><div><ol>
@@ -168,7 +169,7 @@ L.push("","Masa sewa: "+fd(T.s)+" – "+fd(T.e),"Pickup: "+fd(T.pk),"Pemakaian: 
 c.r.forEach(function(a){L.push(a[0]+": "+a[1])});L.push("TOTAL: "+rp(c.tot),"","Rekening refund deposit: "+$("bank").value,"","Persetujuan T&C: ya");return L.join("\n")}
 $("bk").onclick=function(){show(st-1)};
 $("nx").onclick=function(){
-if(st===0){if(!need(["nama","ig","wa","alamat","ktp"],["cPriv","c1"]))return}
+if(st===0){if(!need(["nama","ig","wa","alamat","ktp"],["cKurir","cPriv","c1"]))return}
 if(st===1){if(!need(["dMulai"],[]))return;var bad=getItems().some(function(it){return !it.kode||!it.size||!it.h});if(bad){$("err").textContent="Lengkapi kode, size, dan harga sewa untuk setiap baju.";return}if(!need([],lk?["c2","c3","c4"]:["c3","c4"]))return;if($("xyes").value==="ya"&&getXd()<1){$("err").textContent="Pilih tanggal akhir extra day (setelah masa sewa 3 hari).";return}}
 if(st===2){if(!need(["bank","bukti"],[]))return;if($("addon").value==="free"&&calc().sumH<500000){$("err").textContent="Pouch gratis berlaku untuk minimal sewa Rp500.000 (di luar deposit).";return}$("rev").textContent=summary()}
 if(st<3){show(st+1);if(st===3)initCf();return}
